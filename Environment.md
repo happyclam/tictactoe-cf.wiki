@@ -1,5 +1,5 @@
 ### サーバーサイド
-* heroku（http://tictactoe-cf.herokuapp.com/）
+* heroku.com （[http://tictactoe-cf.herokuapp.com](http://tictactoe-cf.herokuapp.com)）
 * Node.js
 * Express
 
